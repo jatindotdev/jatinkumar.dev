@@ -22,11 +22,10 @@
 <link rel="icon" href="/icons/favicon-32x32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/fonts/anek-latin-v11-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/images/jatin.webp" as="image" type="image/webp">
+<link rel="preload" href="/fonts/anek-latin-v11-400-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/images/jatin-2.webp" as="image" type="image/webp">
 <link rel="stylesheet" href="/css/site.css">
 <link rel="expect" href="#made" blocking="render">
-<link rel="prefetch" href="/cv">
 <script src="/js/move.js"></script>
 <script src="/js/day.js"></script>
 </head>
@@ -50,7 +49,7 @@
       </ul>
       <div class="orbit" data-orbit>
         <div class="body sun" data-body data-move="photo"></div>
-        <div class="body moon" data-body data-move="photo"><img src="/images/jatin.webp" width="667" height="667" alt="" draggable="false"></div>
+        <div class="body moon" data-body data-move="photo"><img src="/images/jatin-2.webp" width="667" height="667" alt="" draggable="false"></div>
         <div class="guide" data-guide hidden aria-hidden="true"><div class="hand"><i class="finger"></i><svg class="arrow" viewBox="0 0 32 32" width="38" height="38"><path d="M6.2 3.4 27 13.1c1.7.8 1.5 3.2-.3 3.7l-8.3 2.2a2 2 0 0 0-1.4 1.3l-2.7 8.1c-.6 1.8-3.1 1.9-3.8.1L3.5 6.1C2.800 4.400 4.500 2.600 6.200 3.400Z"/></svg><span class="tag">Drag me</span></div></div>
       </div>
     </div>
@@ -78,9 +77,9 @@
 
   <div class="street">
     <article class="app phone splito" style="--lot:#6a4fd0">
-      <div class="stand"><div class="shot bare"><img src="/images/apps/splito-2x.webp" srcset="/images/apps/splito-2x.webp 2x, /images/apps/splito-3x.webp 3x" width="250" height="440" alt="Splito showing a ₹4,860 dinner, split by what each person ate"></div></div>
+      <div class="stand"><div class="shot bare"><img loading="lazy" src="/images/apps/splito-2x.webp" srcset="/images/apps/splito-2x.webp 2x, /images/apps/splito-3x.webp 3x" width="250" height="440" alt="Splito showing a ₹4,860 dinner, split by what each person ate"></div></div>
       <div class="about">
-        <div class="title"><img src="/images/apps/splito-icon.png" width="168" height="168" alt=""><h3>Splito</h3></div>
+        <div class="title"><img loading="lazy" src="/images/apps/splito-icon.webp" width="168" height="168" alt=""><h3>Splito</h3></div>
         <p>I asked on X for a Splitwise alternative with less manual entry. Then I started building one.</p>
         <div class="links"><a href="https://apps.apple.com/app/id6820949431">App Store</a><a href="https://niduslabs.dev/splito">About Splito</a></div>
       </div>
@@ -89,7 +88,7 @@
     <article class="app window drop" style="--lot:#3f6b3b">
       <div class="stand"><div class="shot" id="drop-shot" style="--x:87%;--y:87%;--x2:9%"><img loading="lazy" src="/images/apps/drop-ready.webp" width="800" height="504" alt="Drop offering to install Pane"><img loading="lazy" src="/images/apps/drop-done.webp" width="800" height="504" alt="Drop after installing Pane in Applications"></div></div>
       <div class="about">
-        <div class="title"><img src="/images/apps/drop-icon.png" width="168" height="168" alt=""><h3>Drop</h3></div>
+        <div class="title"><img loading="lazy" src="/images/apps/drop-icon.webp" width="168" height="168" alt=""><h3>Drop</h3></div>
         <p>Installs a Mac app straight from its .dmg. No mounting, no dragging, no ejecting.</p>
         <div class="links"><button type="button" data-swap="drop-shot" hidden><span class="flip"><span>Press Install</span><span aria-hidden="true">Undo</span></span></button><a href="https://niduslabs.dev/drop">Get Drop</a></div>
       </div>
@@ -98,7 +97,7 @@
     <article class="app phone" style="--lot:#1f7a66">
       <div class="stand"><div class="shot" id="pane-shot" style="--x:50%;--y:79%"><img loading="lazy" src="/images/apps/pane-plain-2x.webp" srcset="/images/apps/pane-plain-2x.webp 2x, /images/apps/pane-plain-3x.webp 3x" width="250" height="440" alt="An Android emulator inside a Pane window"><img loading="lazy" src="/images/apps/pane-inspect-2x.webp" srcset="/images/apps/pane-inspect-2x.webp 2x, /images/apps/pane-inspect-3x.webp 3x" width="250" height="440" alt="Pane measuring a row on the emulator's screen"></div></div>
       <div class="about">
-        <div class="title"><img src="/images/apps/pane-icon.png" width="168" height="168" alt=""><h3>Pane</h3></div>
+        <div class="title"><img loading="lazy" src="/images/apps/pane-icon.webp" width="168" height="168" alt=""><h3>Pane</h3></div>
         <p>The Android emulator in a clean Mac window. It measures anything on the screen.</p>
         <div class="links"><button type="button" data-swap="pane-shot" hidden><span class="flip"><span>Measure a row</span><span aria-hidden="true">Stop measuring</span></span></button><a href="https://niduslabs.dev/pane">Get Pane</a></div>
       </div>
@@ -107,7 +106,7 @@
     <article class="app phone" style="--lot:#0b3fdc">
       <div class="stand"><div class="shot bare" id="device-shot" style="--x:84%;--y:48.5%"><img loading="lazy" src="/images/apps/device-off-2x.webp" srcset="/images/apps/device-off-2x.webp 2x, /images/apps/device-off-3x.webp 3x" width="250" height="440" alt="iOS Settings with a switch off"><img loading="lazy" src="/images/apps/device-on-2x.webp" srcset="/images/apps/device-on-2x.webp 2x, /images/apps/device-on-3x.webp 3x" width="250" height="440" alt="The same switch, turned on"></div></div>
       <div class="about">
-        <div class="title"><img src="/images/apps/device-icon.svg" width="168" height="168" alt=""><h3>Device</h3></div>
+        <div class="title"><img loading="lazy" src="/images/apps/device-icon.svg" width="168" height="168" alt=""><h3>Device</h3></div>
         <p>Gives a coding agent a phone. One small CLI that taps, types and scrolls simulators.</p>
         <div class="links"><button type="button" data-swap="device-shot" hidden><span class="flip"><span>Tap the switch</span><span aria-hidden="true">Tap it back</span></span></button><a href="https://niduslabs.dev/device">Get Device</a></div>
       </div>
@@ -116,7 +115,7 @@
     <article class="app phone keys" style="--lot:#b4521f">
       <div class="stand"><div class="shot"><img loading="lazy" src="/images/apps/keys-dark.webp" width="1600" height="1000" alt="Keys showing an App Store Connect key, with sample data"></div></div>
       <div class="about">
-        <div class="title"><img src="/images/apps/keys-icon.svg" width="168" height="168" alt=""><h3>Keys</h3></div>
+        <div class="title"><img loading="lazy" src="/images/apps/keys-icon.svg" width="168" height="168" alt=""><h3>Keys</h3></div>
         <p>A vault that knows what a .p8 is and when it expires. Encrypted, on your own Cloudflare account.</p>
         <div class="links"><a href="https://github.com/jatindotdev/keys">Host your own</a></div>
       </div>
@@ -131,9 +130,10 @@
   <p class="lead">I'm a software engineer at <a href="https://www.headout.com">Headout</a>, in Bangalore. I work on the part that lets other companies sell its experiences: the API, affiliates and agents.</p>
 
   <ul class="work">
-    <li><h3>Partner docs</h3><p>The guides and API playground at <a href="https://partner.headout.com/docs">partner.headout.com/docs</a></p></li>
-    <li><h3>Creator campaigns</h3><p>The backend for referral campaigns, wallet credits and creator applications.</p></li>
-    <li><h3>Partner onboarding</h3><p>Salesforce integration, and affiliate terms that get accepted without paperwork.</p></li>
+    <li><h3>Itineraries API</h3><p>Every stop on a trip, across 2,500+ products. <a href="https://partner.headout.com/docs/api-partner/v2/products/itineraries">See the docs</a></p></li>
+    <li><h3>Creator campaigns</h3><p>The backend for 100+ campaigns, and for 200+ creators who applied to opportunities.</p></li>
+    <li><h3>Partner signup</h3><p>Most of the backend for the new flow, from signing up to accepting terms.</p></li>
+    <li><h3>Partner docs</h3><p>The largest contributor to <a href="https://partner.headout.com/docs">partner.headout.com/docs</a></p></li>
   </ul>
 
   <div class="log">

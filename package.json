@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "build": "bun scripts/build.ts",
     "dev": "cf dev",
     "check": "bun run resume --check && cf deploy --dry-run",
     "resume": "bun resume/build.ts"

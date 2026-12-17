@@ -1,9 +1,18 @@
 @font-face {
   font-family: "Anek Latin";
-  src: url("/fonts/anek-latin-v11-latin.woff2") format("woff2");
-  font-weight: 100 800;
-  font-stretch: 75% 125%;
+  src: url("/fonts/anek-latin-v11-400-800.woff2") format("woff2");
+  font-weight: 400 800;
+  font-stretch: 100% 125%;
   font-display: swap;
+}
+/* Arial, sized like Anek Latin, so the text doesn't jump when the font arrives. */
+@font-face {
+  font-family: "Anek Latin fallback";
+  src: local("Arial");
+  size-adjust: 95.7%;
+  ascent-override: 94.1%;
+  descent-override: 20.9%;
+  line-gap-override: 0%;
 }
 
 :root {
@@ -54,7 +63,7 @@ html {
 body {
   margin: 0;
   color: var(--white);
-  font: 420 var(--text) / 1.5 "Anek Latin", system-ui, sans-serif;
+  font: 420 var(--text) / 1.5 "Anek Latin", "Anek Latin fallback", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   overflow-x: clip;
 }
@@ -830,8 +839,8 @@ html:active-view-transition-type(to-home)::view-transition-old(root) {
 .work {
   margin-top: var(--s6);
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--s5) var(--s6);
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--s5);
 }
 .work li {
   border-top: 3px solid var(--ink);

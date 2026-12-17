@@ -8,7 +8,7 @@ A cursor shows how once, then waits with a "Drag me" tag until you drag. It stay
 
 ## Run it
 
-Plain HTML, CSS and two small scripts. No build.
+Plain HTML, CSS and two small scripts.
 
 ```sh
 bun install
@@ -27,10 +27,13 @@ A push to `main` checks the site and deploys it to Cloudflare (`.github/workflow
   - `images/apps/`: real captures of each app, sized to the pixels they are shown at (`-2x`, `-3x`)
   - `images/card.png`: the link preview
   - `_headers`: security headers and caching
+- `scripts/build.ts`: copies `public/` to `dist/` and versions the CSS and script links. `dev` and the deploy run it for you
 - `resume/`: the résumé's words, look and builder
 - `src/worker.js`: sends `cv.` and `www.` to the right page
 - `cloudflare.config.ts`: the Cloudflare setup
 - `assets/profile.png`: the full photo the moon is cut from
+
+**Changing a picture or font?** Give it a new file name, because browsers keep the old one for up to a month. CSS and scripts take care of themselves.
 
 The older version of this site is on the `old-site` branch.
 
@@ -50,6 +53,6 @@ bun run resume
 
 ## Credits
 
-Type is [Anek Latin](https://github.com/EkType/Anek) by Ek Type, under the SIL Open Font License (`public/fonts/anek-latin-OFL.txt`).
+Type is [Anek Latin](https://github.com/EkType/Anek) by Ek Type, under the SIL Open Font License (`public/fonts/anek-latin-OFL.txt`). The file here keeps only the Western letters, weights 400 to 800 and widths 100 to 125.
 
 The PDF uses [XCharter](https://ctan.org/pkg/xcharter), based on Bitstream Charter (`resume/fonts/LICENSE.txt`).
