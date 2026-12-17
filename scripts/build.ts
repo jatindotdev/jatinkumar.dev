@@ -27,4 +27,9 @@ for (const page of PAGES) {
   }
   await Bun.write(`${TO}/${page}`, html);
 }
+// A font never changes under its name, so browsers may keep it for a year.
+const fonts = [...new Bun.Glob("fonts/*.woff2").scanSync(FROM)].sort();
+const fontRules = fonts.map((font) => `/${font}\n  Cache-Control: public, max-age=31536000, immutable\n`);
+await Bun.write(`${TO}/_headers`, `${await Bun.file(`${FROM}/_headers`).text()}\n# Added by scripts/build.ts\n${fontRules.join("")}`);
+
 console.log("Built dist/");

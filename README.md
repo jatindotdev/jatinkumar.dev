@@ -32,7 +32,7 @@ A push to `main` checks the site and deploys it to Cloudflare (`.github/workflow
 - `cloudflare.config.ts`: the Cloudflare setup. It serves files only. The `cv.` and `www.` redirects are rules on the domain, in Cloudflare under Rules
 - `assets/profile.png`: the full photo the moon is cut from
 
-**Changing a picture?** Browsers keep the old one for about a day. Give it a new file name to show it straight away. A changed font always needs a new name. CSS and scripts take care of themselves.
+**Changing a picture?** Keep its name. Returning visitors get the new one within about an hour. A changed font always needs a new name. CSS and scripts take care of themselves.
 
 The older version of this site is on the `old-site` branch.
 

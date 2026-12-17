@@ -4,17 +4,16 @@
   X-Content-Type-Options: nosniff
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 
-# Fonts are kept for a year. A changed one gets a new file name.
-/fonts/*
-  Cache-Control: public, max-age=31536000, immutable
+# Fonts are kept for a year. The build adds a rule for each one by name.
+# Cloudflare sends a rule's headers with a 404 too, so nothing under a * is kept for long.
 
-# Pictures are kept for a day, then refreshed in the background.
+# Kept for an hour, then shown from the saved copy while it refreshes in the background.
 /images/*
-  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
 /icons/*
-  Cache-Control: public, max-age=86400, stale-while-revalidate=2592000
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
 /site.webmanifest
-  Cache-Control: public, max-age=86400, stale-while-revalidate=2592000
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
 
 # Their links carry a version (scripts/build.ts). The short time heals a copy fetched in the middle of a deploy.
 /css/*
