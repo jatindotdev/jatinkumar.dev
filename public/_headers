@@ -4,11 +4,13 @@
   X-Content-Type-Options: nosniff
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 
-# Fonts and pictures: kept for a long time. A changed one gets a new file name.
+# Fonts are kept for a year. A changed one gets a new file name.
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Pictures are kept for a day, then refreshed in the background.
 /images/*
-  Cache-Control: public, max-age=2592000, stale-while-revalidate=31536000
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 /icons/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=2592000
 /site.webmanifest
