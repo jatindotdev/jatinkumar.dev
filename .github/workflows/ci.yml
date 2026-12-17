@@ -51,4 +51,4 @@ jobs:
             echo "::error::The CLOUDFLARE_API_TOKEN secret isn't set for the production environment."
             exit 1
           fi
-          bunx cf deploy --tag "${SHA:0:12}"
+          bun run ship --tag "${SHA:0:12}"

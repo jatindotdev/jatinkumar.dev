@@ -4,8 +4,9 @@
   "type": "module",
   "scripts": {
     "build": "bun scripts/build.ts",
-    "dev": "cf dev",
-    "check": "bun run resume --check && cf deploy --dry-run",
+    "dev": "bun run build && cf dev",
+    "check": "bun run resume --check && bun run build && cf deploy --dry-run",
+    "ship": "bun run build && cf deploy",
     "resume": "bun resume/build.ts"
   },
   "devDependencies": {
