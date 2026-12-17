@@ -29,8 +29,7 @@ A push to `main` checks the site and deploys it to Cloudflare (`.github/workflow
   - `_headers`: security headers and caching
 - `scripts/build.ts`: copies `public/` to `dist/` and versions the CSS and script links. `dev` and the deploy run it for you
 - `resume/`: the résumé's words, look and builder
-- `src/worker.js`: sends `cv.` and `www.` to the right page
-- `cloudflare.config.ts`: the Cloudflare setup
+- `cloudflare.config.ts`: the Cloudflare setup. It serves files only. The `cv.` and `www.` redirects are rules on the domain, in Cloudflare under Rules
 - `assets/profile.png`: the full photo the moon is cut from
 
 **Changing a picture?** Browsers keep the old one for about a day. Give it a new file name to show it straight away. A changed font always needs a new name. CSS and scripts take care of themselves.
