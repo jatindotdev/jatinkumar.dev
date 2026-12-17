@@ -9,6 +9,7 @@ export default defineConfig({
     // A temporary address for checking the site before the domain moves here.
     workersDev: true,
     observability: { enabled: true },
+    domains: ["jatinkumar.dev", "www.jatinkumar.dev", "cv.jatinkumar.dev"],
     assets: {
       htmlHandling: "drop-trailing-slash",
       notFoundHandling: "404-page",
