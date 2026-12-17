@@ -6,8 +6,8 @@ export default defineConfig({
     name: "jatinkumar-dev",
     compatibilityDate: "2026-10-08",
     entrypoint: "src/worker.js",
-    // A temporary address for checking the site before the domain moves here.
-    workersDev: true,
+    workersDev: false,
+    previewUrls: false,
     observability: { enabled: true },
     domains: ["jatinkumar.dev", "www.jatinkumar.dev", "cv.jatinkumar.dev"],
     assets: {
